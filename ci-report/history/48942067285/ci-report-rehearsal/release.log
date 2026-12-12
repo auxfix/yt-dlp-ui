@@ -1,0 +1,12 @@
+  Winch_0.0.2_amd64.AppImage — 295 MB
+  Winch_0.0.2_amd64.deb — 236 MB
+  Winch_0.0.2_x64-setup.exe — 156 MB
+  Winch_0.0.2_universal.dmg — 254 MB
+RELEASE verify: OK — SHA256SUMS Winch_0.0.2_amd64.AppImage Winch_0.0.2_amd64.deb Winch_0.0.2_universal.dmg Winch_0.0.2_x64-setup.exe 
+RELEASE dry-run: OK — nothing published; would attach:
+  SHA256SUMS
+  Winch_0.0.2_amd64.AppImage
+  Winch_0.0.2_amd64.deb
+  Winch_0.0.2_universal.dmg
+  Winch_0.0.2_x64-setup.exe
+RELEASE dry-run: notes assembled from /home/runner/work/winch/winch/.github/release-notes/v0.0.1.md (55 lines)

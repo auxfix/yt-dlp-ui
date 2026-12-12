@@ -1,0 +1,16 @@
+ok   - upload without secrets skips with one line
+ok   - purge without secrets skips with one line
+ok   - stub aws never called without secrets
+ok   - every artifact + SHA256SUMS uploaded under releases/<tag>/
+ok   - immutable Cache-Control on artifacts
+ok   - endpoint flag passed
+ok   - table has 5 ok rows
+ok   - table columns are name<TAB>url<TAB>ok
+ok   - dead URL yields a fail row
+ok   - latest.json + releases.json uploaded to the bucket root
+ok   - manifest cache-control is must-revalidate, not immutable
+ok   - purge POSTs to the CDN cache/tasks endpoint
+ok   - purge uses the configured auth header
+ok   - purge covers /releases/<tag>/ and /latest.json
+ok   - purge reports the task accepted
+test-mirror: 0 failure(s)

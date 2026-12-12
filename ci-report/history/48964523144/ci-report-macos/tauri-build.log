@@ -1,0 +1,101 @@
+
+> winch@0.0.2 tauri
+> tauri build --target universal-apple-darwin --bundles dmg
+
+        Info Looking up installed tauri packages to check mismatched versions...
+     Running beforeBuildCommand `npm run build`
+
+> winch@0.0.2 build
+> tsc && vite build
+
+[36mvite v8.3.4 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 30 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.17 kB │ gzip:  0.65 kB
+dist/assets/index-BqmpBYUs.css   17.31 kB │ gzip:  4.36 kB
+dist/assets/index-DynVwwon.js   260.74 kB │ gzip: 80.88 kB
+
+[32m✓ built in 140ms[39m
+[1m[92m   Compiling[0m objc2-core-graphics v0.3.2
+[1m[92m   Compiling[0m zerocopy v0.8.27
+[1m[92m   Compiling[0m num-traits v0.2.19
+[1m[92m   Compiling[0m zerocopy-derive v0.8.27
+[1m[92m   Compiling[0m objc2-app-kit v0.3.2
+[1m[92m   Compiling[0m zune-core v0.5.4
+[1m[92m   Compiling[0m zune-jpeg v0.5.15
+[1m[92m   Compiling[0m half v2.7.1
+[1m[92m   Compiling[0m weezl v0.1.12
+[1m[92m   Compiling[0m fax v0.2.7
+[1m[92m   Compiling[0m quick-error v2.0.1
+[1m[92m   Compiling[0m pxfm v0.2.1
+[1m[92m   Compiling[0m tiff v0.11.3
+[1m[92m   Compiling[0m objc2-web-kit v0.3.2
+[1m[92m   Compiling[0m wry v0.57.0
+[1m[92m   Compiling[0m tauri-runtime v2.12.2
+[1m[92m   Compiling[0m tao v0.37.1
+[1m[92m   Compiling[0m muda v0.20.0
+[1m[92m   Compiling[0m tauri-runtime-wry v2.12.2
+[1m[92m   Compiling[0m window-vibrancy v0.8.1
+[1m[92m   Compiling[0m moxcms v0.8.2
+[1m[92m   Compiling[0m tauri v2.12.4
+[1m[92m   Compiling[0m tauri-plugin-clipboard-manager v2.5.0
+[1m[92m   Compiling[0m bytemuck v1.25.2
+[1m[92m   Compiling[0m byteorder-lite v0.1.0
+[1m[92m   Compiling[0m rfd v0.16.0
+[1m[92m   Compiling[0m image v0.25.10
+[1m[92m   Compiling[0m tauri-plugin-fs v2.7.1
+[1m[92m   Compiling[0m arboard v3.7.0
+[1m[92m   Compiling[0m winch v0.0.2 (/Users/runner/work/winch/winch/src-tauri)
+[1m[92m   Compiling[0m tauri-plugin-opener v2.7.3
+[1m[92m   Compiling[0m tauri-plugin-dialog v2.8.3
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 2m 56s
+[1m[92m   Compiling[0m objc2-core-graphics v0.3.2
+[1m[92m   Compiling[0m zerocopy v0.8.27
+[1m[92m   Compiling[0m num-traits v0.2.19
+[1m[92m   Compiling[0m zune-core v0.5.4
+[1m[92m   Compiling[0m zune-jpeg v0.5.15
+[1m[92m   Compiling[0m objc2-app-kit v0.3.2
+[1m[92m   Compiling[0m half v2.7.1
+[1m[92m   Compiling[0m fax v0.2.7
+[1m[92m   Compiling[0m quick-error v2.0.1
+[1m[92m   Compiling[0m pxfm v0.2.1
+[1m[92m   Compiling[0m weezl v0.1.12
+[1m[92m   Compiling[0m tiff v0.11.3
+[1m[92m   Compiling[0m objc2-web-kit v0.3.2
+[1m[92m   Compiling[0m wry v0.57.0
+[1m[92m   Compiling[0m tauri-runtime v2.12.2
+[1m[92m   Compiling[0m tao v0.37.1
+[1m[92m   Compiling[0m muda v0.20.0
+[1m[92m   Compiling[0m tauri-runtime-wry v2.12.2
+[1m[92m   Compiling[0m window-vibrancy v0.8.1
+[1m[92m   Compiling[0m moxcms v0.8.2
+[1m[92m   Compiling[0m tauri v2.12.4
+[1m[92m   Compiling[0m bytemuck v1.25.2
+[1m[92m   Compiling[0m byteorder-lite v0.1.0
+[1m[92m   Compiling[0m tauri-plugin-clipboard-manager v2.5.0
+[1m[92m   Compiling[0m rfd v0.16.0
+[1m[92m   Compiling[0m winch v0.0.2 (/Users/runner/work/winch/winch/src-tauri)
+[1m[92m   Compiling[0m image v0.25.10
+[1m[92m   Compiling[0m tauri-plugin-fs v2.7.1
+[1m[92m   Compiling[0m arboard v3.7.0
+[1m[92m   Compiling[0m tauri-plugin-dialog v2.8.3
+[1m[92m   Compiling[0m tauri-plugin-opener v2.7.3
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 2m 30s
+       Built application at: /Users/runner/work/winch/winch/src-tauri/target/universal-apple-darwin/release/winch
+    Bundling Winch.app (/Users/runner/work/winch/winch/src-tauri/target/universal-apple-darwin/release/bundle/macos/Winch.app)
+     Signing with identity "-"
+Signing with identity "-"
+Signing /Users/runner/work/winch/winch/src-tauri/target/universal-apple-darwin/release/bundle/macos/Winch.app/Contents/MacOS/winch
+/Users/runner/work/winch/winch/src-tauri/target/universal-apple-darwin/release/bundle/macos/Winch.app/Contents/MacOS/winch: replacing existing signature
+Signing with identity "-"
+Signing /Users/runner/work/winch/winch/src-tauri/target/universal-apple-darwin/release/bundle/macos/Winch.app
+/Users/runner/work/winch/winch/src-tauri/target/universal-apple-darwin/release/bundle/macos/Winch.app: replacing existing signature
+        Warn skipping app notarization, no APPLE_ID & APPLE_PASSWORD & APPLE_TEAM_ID or APPLE_API_KEY & APPLE_API_ISSUER & APPLE_API_KEY_PATH environment variables found
+    Bundling Winch_0.0.2_universal.dmg (/Users/runner/work/winch/winch/src-tauri/target/universal-apple-darwin/release/bundle/dmg/Winch_0.0.2_universal.dmg)
+     Running bundle_dmg.sh
+    Cleaning /Users/runner/work/winch/winch/src-tauri/target/universal-apple-darwin/release/bundle/macos/Winch.app
+    Finished 1 bundle at:
+        /Users/runner/work/winch/winch/src-tauri/target/universal-apple-darwin/release/bundle/dmg/Winch_0.0.2_universal.dmg (243.02 MiB)
+

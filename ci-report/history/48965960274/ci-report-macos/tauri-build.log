@@ -1,0 +1,40 @@
+
+> winch@0.0.2 tauri
+> tauri build --target universal-apple-darwin --bundles dmg
+
+        Info Looking up installed tauri packages to check mismatched versions...
+     Running beforeBuildCommand `npm run build`
+
+> winch@0.0.2 build
+> tsc && vite build
+
+[36mvite v8.3.4 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 30 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.17 kB │ gzip:  0.65 kB
+dist/assets/index-BqmpBYUs.css   17.31 kB │ gzip:  4.36 kB
+dist/assets/index-DynVwwon.js   260.74 kB │ gzip: 80.88 kB
+
+[32m✓ built in 404ms[39m
+[1m[92m   Compiling[0m winch v0.0.2 (/Users/runner/work/winch/winch/src-tauri)
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 4m 02s
+[1m[92m   Compiling[0m winch v0.0.2 (/Users/runner/work/winch/winch/src-tauri)
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 3m 21s
+       Built application at: /Users/runner/work/winch/winch/src-tauri/target/universal-apple-darwin/release/winch
+    Bundling Winch.app (/Users/runner/work/winch/winch/src-tauri/target/universal-apple-darwin/release/bundle/macos/Winch.app)
+     Signing with identity "-"
+Signing with identity "-"
+Signing /Users/runner/work/winch/winch/src-tauri/target/universal-apple-darwin/release/bundle/macos/Winch.app/Contents/MacOS/winch
+/Users/runner/work/winch/winch/src-tauri/target/universal-apple-darwin/release/bundle/macos/Winch.app/Contents/MacOS/winch: replacing existing signature
+Signing with identity "-"
+Signing /Users/runner/work/winch/winch/src-tauri/target/universal-apple-darwin/release/bundle/macos/Winch.app
+/Users/runner/work/winch/winch/src-tauri/target/universal-apple-darwin/release/bundle/macos/Winch.app: replacing existing signature
+        Warn skipping app notarization, no APPLE_ID & APPLE_PASSWORD & APPLE_TEAM_ID or APPLE_API_KEY & APPLE_API_ISSUER & APPLE_API_KEY_PATH environment variables found
+    Bundling Winch_0.0.2_universal.dmg (/Users/runner/work/winch/winch/src-tauri/target/universal-apple-darwin/release/bundle/dmg/Winch_0.0.2_universal.dmg)
+     Running bundle_dmg.sh
+    Cleaning /Users/runner/work/winch/winch/src-tauri/target/universal-apple-darwin/release/bundle/macos/Winch.app
+    Finished 1 bundle at:
+        /Users/runner/work/winch/winch/src-tauri/target/universal-apple-darwin/release/bundle/dmg/Winch_0.0.2_universal.dmg (243.02 MiB)
+

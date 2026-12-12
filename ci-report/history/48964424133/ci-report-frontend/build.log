@@ -1,0 +1,14 @@
+
+> winch@0.0.2 build
+> tsc && vite build
+
+[36mvite v8.3.4 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 30 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.17 kB │ gzip:  0.65 kB
+dist/assets/index-BqmpBYUs.css   17.31 kB │ gzip:  4.36 kB
+dist/assets/index-DynVwwon.js   260.74 kB │ gzip: 80.88 kB
+
+[32m✓ built in 131ms[39m

@@ -1,0 +1,5 @@
+### release — FAILED (exit 1)
+
+```
+RELEASE FAIL — expected exactly one *.AppImage in dist/, found 0
+```

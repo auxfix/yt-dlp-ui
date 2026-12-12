@@ -1,0 +1,111 @@
+
+> winch@0.0.2 tauri
+> tauri build --bundles appimage,deb
+
+        Info Looking up installed tauri packages to check mismatched versions...
+     Running beforeBuildCommand `npm run build`
+
+> winch@0.0.2 build
+> tsc && vite build
+
+[36mvite v8.3.4 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 30 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.17 kB │ gzip:  0.65 kB
+dist/assets/index-BqmpBYUs.css   17.31 kB │ gzip:  4.36 kB
+dist/assets/index-DynVwwon.js   260.74 kB │ gzip: 80.88 kB
+
+[32m✓ built in 143ms[39m
+[1m[92m    Updating[0m crates.io index
+[1m[92m Downloading[0m crates ...
+[1m[92m  Downloaded[0m arboard v3.7.0
+[1m[92m  Downloaded[0m byteorder-lite v0.1.0
+[1m[92m  Downloaded[0m downcast-rs v1.2.1
+[1m[92m  Downloaded[0m fax v0.2.7
+[1m[92m  Downloaded[0m fixedbitset v0.5.9
+[1m[92m  Downloaded[0m foldhash v0.1.5
+[1m[92m  Downloaded[0m gethostname v1.1.0
+[1m[92m  Downloaded[0m half v2.7.1
+[1m[92m  Downloaded[0m hashbrown v0.15.5
+[1m[92m  Downloaded[0m image v0.25.10
+[1m[92m  Downloaded[0m moxcms v0.8.2
+[1m[92m  Downloaded[0m nom v8.0.0
+[1m[92m  Downloaded[0m os_pipe v1.2.4
+[1m[92m  Downloaded[0m petgraph v0.8.3
+[1m[92m  Downloaded[0m quick-error v2.0.1
+[1m[92m  Downloaded[0m quick-xml v0.41.0
+[1m[92m  Downloaded[0m pxfm v0.2.1
+[1m[92m  Downloaded[0m tauri-plugin-clipboard-manager v2.5.0
+[1m[92m  Downloaded[0m tiff v0.11.3
+[1m[92m  Downloaded[0m tree_magic_mini v3.2.2
+[1m[92m  Downloaded[0m wayland-sys v0.31.11
+[1m[92m  Downloaded[0m wayland-protocols-wlr v0.3.12
+[1m[92m  Downloaded[0m wayland-backend v0.3.17
+[1m[92m  Downloaded[0m wayland-scanner v0.31.11
+[1m[92m  Downloaded[0m wayland-client v0.31.15
+[1m[92m  Downloaded[0m wayland-protocols v0.32.13
+[1m[92m  Downloaded[0m weezl v0.1.12
+[1m[92m  Downloaded[0m wl-clipboard-rs v0.9.5
+[1m[92m  Downloaded[0m x11rb v0.13.2
+[1m[92m  Downloaded[0m x11rb-protocol v0.13.2
+[1m[92m  Downloaded[0m zune-core v0.5.4
+[1m[92m  Downloaded[0m zune-jpeg v0.5.15
+[1m[92m   Compiling[0m rustix v1.1.6
+[1m[92m   Compiling[0m linux-raw-sys v0.12.1
+[1m[92m   Compiling[0m wayland-sys v0.31.11
+[1m[92m   Compiling[0m wayland-backend v0.3.17
+[1m[92m   Compiling[0m simd-adler32 v0.3.10
+[1m[92m   Compiling[0m quick-xml v0.41.0
+[1m[92m   Compiling[0m downcast-rs v1.2.1
+[1m[92m   Compiling[0m adler2 v2.0.1
+[1m[92m   Compiling[0m wayland-client v0.31.15
+[1m[92m   Compiling[0m crc32fast v1.5.2
+[1m[92m   Compiling[0m num-traits v0.2.19
+[1m[92m   Compiling[0m foldhash v0.1.5
+[1m[92m   Compiling[0m hashbrown v0.15.5
+[1m[92m   Compiling[0m miniz_oxide v0.9.1
+[1m[92m   Compiling[0m wayland-scanner v0.31.11
+[1m[92m   Compiling[0m fixedbitset v0.5.9
+[1m[92m   Compiling[0m petgraph v0.8.3
+[1m[92m   Compiling[0m flate2 v1.1.10
+[1m[92m   Compiling[0m miniz_oxide v0.8.9
+[1m[92m   Compiling[0m fdeflate v0.3.7
+[1m[92m   Compiling[0m nom v8.0.0
+[1m[92m   Compiling[0m pxfm v0.2.1
+[1m[92m   Compiling[0m png v0.18.1
+[1m[92m   Compiling[0m polling v3.12.0
+[1m[92m   Compiling[0m async-io v2.6.0
+[1m[92m   Compiling[0m async-signal v0.2.15
+[1m[92m   Compiling[0m tree_magic_mini v3.2.2
+[1m[92m   Compiling[0m moxcms v0.8.2
+[1m[92m   Compiling[0m wayland-protocols v0.32.13
+[1m[92m   Compiling[0m gethostname v1.1.0
+[1m[92m   Compiling[0m tauri-plugin-clipboard-manager v2.5.0
+[1m[92m   Compiling[0m os_pipe v1.2.4
+[1m[92m   Compiling[0m byteorder-lite v0.1.0
+[1m[92m   Compiling[0m bytemuck v1.25.2
+[1m[92m   Compiling[0m x11rb-protocol v0.13.2
+[1m[92m   Compiling[0m image v0.25.10
+[1m[92m   Compiling[0m wayland-protocols-wlr v0.3.12
+[1m[92m   Compiling[0m wl-clipboard-rs v0.9.5
+[1m[92m   Compiling[0m x11rb v0.13.2
+[1m[92m   Compiling[0m async-process v2.6.0
+[1m[92m   Compiling[0m zbus v5.19.0
+[1m[92m   Compiling[0m arboard v3.7.0
+[1m[92m   Compiling[0m winch v0.0.2 (/home/runner/work/winch/winch/src-tauri)
+[1m[92m   Compiling[0m tauri-plugin-opener v2.7.3
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 2m 33s
+       Built application at: /home/runner/work/winch/winch/src-tauri/target/release/winch
+        Info Patching /home/runner/work/winch/winch/src-tauri/target/release/winch with bundle type information: appimage
+ Downloading https://github.com/tauri-apps/binary-releases/releases/download/apprun-old/AppRun-x86_64
+ Downloading https://github.com/tauri-apps/binary-releases/releases/download/linuxdeploy-07333c6/linuxdeploy-x86_64.AppImage
+ Downloading https://github.com/linuxdeploy/linuxdeploy-plugin-appimage/releases/download/continuous/linuxdeploy-plugin-appimage-x86_64.AppImage
+    Bundling Winch_0.0.2_amd64.AppImage (/home/runner/work/winch/winch/src-tauri/target/release/bundle/appimage/Winch_0.0.2_amd64.AppImage)
+        Info Patching /home/runner/work/winch/winch/src-tauri/target/release/winch with bundle type information: deb
+    Bundling Winch_0.0.2_amd64.deb (/home/runner/work/winch/winch/src-tauri/target/release/bundle/deb/Winch_0.0.2_amd64.deb)
+    Finished 2 bundles at:
+        /home/runner/work/winch/winch/src-tauri/target/release/bundle/appimage/Winch_0.0.2_amd64.AppImage (282.33 MiB)
+        /home/runner/work/winch/winch/src-tauri/target/release/bundle/deb/Winch_0.0.2_amd64.deb (226.01 MiB)
+

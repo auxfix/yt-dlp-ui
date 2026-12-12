@@ -1,0 +1,232 @@
+
+> winch@0.0.2 tauri
+> tauri build --bundles appimage,deb
+
+        Info Looking up installed tauri packages to check mismatched versions...
+     Running beforeBuildCommand `npm run build`
+
+> winch@0.0.2 build
+> tsc && vite build
+
+[36mvite v8.3.4 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 24 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.17 kB │ gzip:  0.65 kB
+dist/assets/index-VRqEig4G.css   13.83 kB │ gzip:  3.61 kB
+dist/assets/index-BuxpYeAz.js   243.36 kB │ gzip: 76.15 kB
+
+[32m✓ built in 125ms[39m
+[1m[92m    Updating[0m crates.io index
+[1m[92m Downloading[0m crates ...
+[1m[92m  Downloaded[0m async-broadcast v0.7.2
+[1m[92m  Downloaded[0m async-lock v3.5.0
+[1m[92m  Downloaded[0m async-executor v1.14.1
+[1m[92m  Downloaded[0m async-io v2.6.0
+[1m[92m  Downloaded[0m async-channel v2.5.0
+[1m[92m  Downloaded[0m async-recursion v1.2.0
+[1m[92m  Downloaded[0m blocking v1.7.0
+[1m[92m  Downloaded[0m async-signal v0.2.15
+[1m[92m  Downloaded[0m async-task v4.8.0
+[1m[92m  Downloaded[0m async-trait v0.1.92
+[1m[92m  Downloaded[0m concurrent-queue v2.5.0
+[1m[92m  Downloaded[0m async-process v2.6.0
+[1m[92m  Downloaded[0m endi v1.1.1
+[1m[92m  Downloaded[0m enumflags2 v0.7.12
+[1m[92m  Downloaded[0m event-listener v5.4.2
+[1m[92m  Downloaded[0m errno v0.3.15
+[1m[92m  Downloaded[0m event-listener-strategy v0.5.4
+[1m[92m  Downloaded[0m enumflags2_derive v0.7.12
+[1m[92m  Downloaded[0m futures-lite v2.7.0
+[1m[92m  Downloaded[0m is-docker v0.2.0
+[1m[92m  Downloaded[0m is-wsl v0.4.0
+[1m[92m  Downloaded[0m linux-raw-sys v0.12.1
+[1m[92m  Downloaded[0m ordered-stream v0.2.0
+[1m[92m  Downloaded[0m parking v2.2.1
+[1m[92m  Downloaded[0m open v5.4.5
+[1m[92m  Downloaded[0m piper v0.2.5
+[1m[92m  Downloaded[0m polling v3.12.0
+[1m[92m  Downloaded[0m rustix v1.1.6
+[1m[92m  Downloaded[0m signal-hook-registry v1.4.9
+[1m[92m  Downloaded[0m tauri-plugin-opener v2.7.3
+[1m[92m  Downloaded[0m tracing-attributes v0.1.32
+[1m[92m  Downloaded[0m zcheapstr v1.4.0
+[1m[92m  Downloaded[0m zbus_names v4.3.5
+[1m[92m  Downloaded[0m zbus v5.19.0
+[1m[92m  Downloaded[0m zbus_macros v5.19.0
+[1m[92m  Downloaded[0m zvariant_derive v5.15.1
+[1m[92m  Downloaded[0m zvariant v5.15.1
+[1m[92m  Downloaded[0m zvariant_utils v4.2.0
+[1m[92m   Compiling[0m syn v3.0.9
+[1m[92m   Compiling[0m winnow v1.0.4
+[1m[92m   Compiling[0m slab v0.4.12
+[1m[92m   Compiling[0m toml_datetime v1.1.2+spec-1.1.0
+[1m[92m   Compiling[0m bitflags v2.13.2
+[1m[92m   Compiling[0m parking v2.2.1
+[1m[92m   Compiling[0m enumflags2_derive v0.7.12
+[1m[92m   Compiling[0m toml_parser v1.1.5+spec-1.1.0
+[1m[92m   Compiling[0m fastrand v2.5.0
+[1m[92m   Compiling[0m proc-macro2 v1.0.107
+[1m[92m   Compiling[0m toml v1.1.8+spec-1.1.0
+[1m[92m   Compiling[0m toml_edit v0.25.17+spec-1.1.0
+[1m[92m   Compiling[0m embed-resource v3.0.12
+[1m[92m   Compiling[0m tauri-winres v0.3.6
+[1m[92m   Compiling[0m proc-macro-crate v3.5.0
+[1m[92m   Compiling[0m event-listener v5.4.2
+[1m[92m   Compiling[0m concurrent-queue v2.5.0
+[1m[92m   Compiling[0m rustix v1.1.6
+[1m[92m   Compiling[0m unicode-ident v1.0.27
+[1m[92m   Compiling[0m event-listener-strategy v0.5.4
+[1m[92m   Compiling[0m futures-lite v2.7.0
+[1m[92m   Compiling[0m synstructure v0.14.0
+[1m[92m   Compiling[0m darling_core v0.24.1
+[1m[92m   Compiling[0m quote v1.0.47
+[1m[92m   Compiling[0m linux-raw-sys v0.12.1
+[1m[92m   Compiling[0m serde_derive v1.0.229
+[1m[92m   Compiling[0m zerofrom-derive v0.1.8
+[1m[92m   Compiling[0m yoke-derive v0.8.4
+[1m[92m   Compiling[0m zerovec-derive v0.11.6
+[1m[92m   Compiling[0m displaydoc v0.2.7
+[1m[92m   Compiling[0m zerofrom v0.1.8
+[1m[92m   Compiling[0m yoke v0.8.3
+[1m[92m   Compiling[0m thiserror-impl v2.0.21
+[1m[92m   Compiling[0m futures-macro v0.3.34
+[1m[92m   Compiling[0m serde v1.0.229
+[1m[92m   Compiling[0m zerovec v0.11.8
+[1m[92m   Compiling[0m toml_datetime v0.6.3
+[1m[92m   Compiling[0m serde_spanned v0.6.9
+[1m[92m   Compiling[0m futures-util v0.3.34
+[1m[92m   Compiling[0m toml_edit v0.20.2
+[1m[92m   Compiling[0m tinystr v0.8.4
+[1m[92m   Compiling[0m icu_locale_core v2.3.0
+[1m[92m   Compiling[0m potential_utf v0.1.6
+[1m[92m   Compiling[0m zerotrie v0.2.5
+[1m[92m   Compiling[0m icu_collections v2.3.0
+[1m[92m   Compiling[0m icu_provider v2.3.1
+[1m[92m   Compiling[0m darling_macro v0.24.1
+[1m[92m   Compiling[0m icu_normalizer v2.3.0
+[1m[92m   Compiling[0m toml v0.8.2
+[1m[92m   Compiling[0m system-deps v6.2.2
+[1m[92m   Compiling[0m darling v0.24.1
+[1m[92m   Compiling[0m serde_with_macros v3.24.0
+[1m[92m   Compiling[0m icu_properties v2.3.0
+[1m[92m   Compiling[0m glib-sys v0.18.1
+[1m[92m   Compiling[0m gobject-sys v0.18.0
+[1m[92m   Compiling[0m gio-sys v0.18.1
+[1m[92m   Compiling[0m gdk-sys v0.18.2
+[1m[92m   Compiling[0m gdk-pixbuf-sys v0.18.0
+[1m[92m   Compiling[0m pango-sys v0.18.0
+[1m[92m   Compiling[0m atk-sys v0.18.2
+[1m[92m   Compiling[0m cairo-sys-rs v0.18.2
+[1m[92m   Compiling[0m proc-macro-crate v2.0.2
+[1m[92m   Compiling[0m idna_adapter v1.2.2
+[1m[92m   Compiling[0m idna v1.1.0
+[1m[92m   Compiling[0m cssparser-macros v0.7.1
+[1m[92m   Compiling[0m glib-macros v0.18.5
+[1m[92m   Compiling[0m cssparser v0.37.0
+[1m[92m   Compiling[0m url v2.5.8
+[1m[92m   Compiling[0m futures-executor v0.3.34
+[1m[92m   Compiling[0m thiserror v2.0.21
+[1m[92m   Compiling[0m selectors v0.38.0
+[1m[92m   Compiling[0m cargo-platform v0.1.9
+[1m[92m   Compiling[0m jsonptr v0.7.1
+[1m[92m   Compiling[0m indexmap v1.9.3
+[1m[92m   Compiling[0m json-patch v4.2.0
+[1m[92m   Compiling[0m schemars v0.8.22
+[1m[92m   Compiling[0m cargo_metadata v0.19.2
+[1m[92m   Compiling[0m dom_query v0.28.0
+[1m[92m   Compiling[0m glib v0.18.5
+[1m[92m   Compiling[0m urlpattern v0.6.0
+[1m[92m   Compiling[0m serde_with v3.24.0
+[1m[92m   Compiling[0m gtk-sys v0.18.2
+[1m[92m   Compiling[0m plist v1.10.1
+[1m[92m   Compiling[0m tauri-utils v2.10.2
+[1m[92m   Compiling[0m toml_edit v0.19.15
+[1m[92m   Compiling[0m gio v0.18.4
+[1m[92m   Compiling[0m cairo-rs v0.18.5
+[1m[92m   Compiling[0m proc-macro-crate v1.3.1
+[1m[92m   Compiling[0m javascriptcore-rs-sys v1.1.1
+[1m[92m   Compiling[0m soup3-sys v0.5.0
+[1m[92m   Compiling[0m cargo_toml v1.0.1
+[1m[92m   Compiling[0m tauri-build v2.7.3
+[1m[92m   Compiling[0m gtk3-macros v0.18.2
+[1m[92m   Compiling[0m atk v0.18.2
+[1m[92m   Compiling[0m gtk v0.18.2
+[1m[92m   Compiling[0m webkit2gtk-sys v2.0.2
+[1m[92m   Compiling[0m tauri-plugin v2.7.2
+[1m[92m   Compiling[0m gdkx11-sys v0.18.2
+[1m[92m   Compiling[0m dpi v0.1.2
+[1m[92m   Compiling[0m tauri v2.12.4
+[1m[92m   Compiling[0m javascriptcore-rs v1.1.2
+[1m[92m   Compiling[0m zvariant_utils v4.2.0
+[1m[92m   Compiling[0m zvariant_derive v5.15.1
+[1m[92m   Compiling[0m wry v0.57.0
+[1m[92m   Compiling[0m gdkwayland-sys v0.18.2
+[1m[92m   Compiling[0m tracing-attributes v0.1.32
+[1m[92m   Compiling[0m gdk-pixbuf v0.18.5
+[1m[92m   Compiling[0m pango v0.18.3
+[1m[92m   Compiling[0m gdk v0.18.2
+[1m[92m   Compiling[0m soup3 v0.5.0
+[1m[92m   Compiling[0m async-io v2.6.0
+[1m[92m   Compiling[0m tracing v0.1.44
+[1m[92m   Compiling[0m tauri-codegen v2.7.3
+[1m[92m   Compiling[0m gdkx11 v0.18.2
+[1m[92m   Compiling[0m polling v3.12.0
+[1m[92m   Compiling[0m tauri-plugin-fs v2.7.1
+[1m[92m   Compiling[0m keyboard-types v0.8.3
+[1m[92m   Compiling[0m enumflags2 v0.7.12
+[1m[92m   Compiling[0m zcheapstr v1.4.0
+[1m[92m   Compiling[0m serde_repr v0.1.21
+[1m[92m   Compiling[0m errno v0.3.15
+[1m[92m   Compiling[0m async-task v4.8.0
+[1m[92m   Compiling[0m endi v1.1.1
+[1m[92m   Compiling[0m zvariant v5.15.1
+[1m[92m   Compiling[0m serialize-to-javascript v0.1.2
+[1m[92m   Compiling[0m signal-hook-registry v1.4.9
+[1m[92m   Compiling[0m tauri-macros v2.7.3
+[1m[92m   Compiling[0m async-channel v2.5.0
+[1m[92m   Compiling[0m async-signal v0.2.15
+[1m[92m   Compiling[0m zbus_names v4.3.5
+[1m[92m   Compiling[0m tauri-plugin-opener v2.7.3
+[1m[92m   Compiling[0m tauri-plugin-dialog v2.8.3
+[1m[92m   Compiling[0m async-lock v3.5.0
+[1m[92m   Compiling[0m piper v0.2.5
+[1m[92m   Compiling[0m is-docker v0.2.0
+[1m[92m   Compiling[0m rfd v0.16.0
+[1m[92m   Compiling[0m hyper-util v0.1.21
+[1m[92m   Compiling[0m tower v0.5.3
+[1m[92m   Compiling[0m async-process v2.6.0
+[1m[92m   Compiling[0m is-wsl v0.4.0
+[1m[92m   Compiling[0m blocking v1.7.0
+[1m[92m   Compiling[0m zbus_macros v5.19.0
+[1m[92m   Compiling[0m async-executor v1.14.1
+[1m[92m   Compiling[0m async-trait v0.1.92
+[1m[92m   Compiling[0m webkit2gtk v2.0.2
+[1m[92m   Compiling[0m tao v0.37.1
+[1m[92m   Compiling[0m muda v0.20.0
+[1m[92m   Compiling[0m async-recursion v1.2.0
+[1m[92m   Compiling[0m async-broadcast v0.7.2
+[1m[92m   Compiling[0m ordered-stream v0.2.0
+[1m[92m   Compiling[0m hex v0.4.3
+[1m[92m   Compiling[0m tauri-runtime v2.12.2
+[1m[92m   Compiling[0m tauri-runtime-wry v2.12.2
+[1m[92m   Compiling[0m zbus v5.19.0
+[1m[92m   Compiling[0m hyper-rustls v0.27.10
+[1m[92m   Compiling[0m open v5.4.5
+[1m[92m   Compiling[0m tower-http v0.6.11
+[1m[92m   Compiling[0m winch v0.0.2 (/home/runner/work/winch/winch/src-tauri)
+[1m[92m   Compiling[0m reqwest v0.13.5
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 3m 03s
+       Built application at: /home/runner/work/winch/winch/src-tauri/target/release/winch
+        Info Patching /home/runner/work/winch/winch/src-tauri/target/release/winch with bundle type information: appimage
+ Downloading https://github.com/tauri-apps/binary-releases/releases/download/apprun-old/AppRun-x86_64
+ Downloading https://github.com/tauri-apps/binary-releases/releases/download/linuxdeploy-07333c6/linuxdeploy-x86_64.AppImage
+ Downloading https://github.com/linuxdeploy/linuxdeploy-plugin-appimage/releases/download/continuous/linuxdeploy-plugin-appimage-x86_64.AppImage
+    Bundling Winch_0.0.2_amd64.AppImage (/home/runner/work/winch/winch/src-tauri/target/release/bundle/appimage/Winch_0.0.2_amd64.AppImage)
+        Info Patching /home/runner/work/winch/winch/src-tauri/target/release/winch with bundle type information: deb
+    Bundling Winch_0.0.2_amd64.deb (/home/runner/work/winch/winch/src-tauri/target/release/bundle/deb/Winch_0.0.2_amd64.deb)
+    Finished 2 bundles at:
+        /home/runner/work/winch/winch/src-tauri/target/release/bundle/appimage/Winch_0.0.2_amd64.AppImage (281.88 MiB)
+        /home/runner/work/winch/winch/src-tauri/target/release/bundle/deb/Winch_0.0.2_amd64.deb (225.42 MiB)
+

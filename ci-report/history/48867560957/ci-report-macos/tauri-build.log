@@ -1,0 +1,40 @@
+
+> yt-ui@0.0.2 tauri
+> tauri build --target universal-apple-darwin --bundles dmg
+
+        Info Looking up installed tauri packages to check mismatched versions...
+     Running beforeBuildCommand `npm run build`
+
+> yt-ui@0.0.2 build
+> tsc && vite build
+
+[36mvite v8.3.4 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 23 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.73 kB │ gzip:  0.44 kB
+dist/assets/index-BNJ7jJaJ.css   12.38 kB │ gzip:  3.32 kB
+dist/assets/index-Dc6_BBPk.js   232.96 kB │ gzip: 72.74 kB
+
+[32m✓ built in 148ms[39m
+[1m[92m   Compiling[0m yt-ui v0.0.2 (/Users/runner/work/yt-dlp-ui/yt-dlp-ui/src-tauri)
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 1m 21s
+[1m[92m   Compiling[0m yt-ui v0.0.2 (/Users/runner/work/yt-dlp-ui/yt-dlp-ui/src-tauri)
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 1m 12s
+       Built application at: /Users/runner/work/yt-dlp-ui/yt-dlp-ui/src-tauri/target/universal-apple-darwin/release/yt-ui
+    Bundling yt-ui.app (/Users/runner/work/yt-dlp-ui/yt-dlp-ui/src-tauri/target/universal-apple-darwin/release/bundle/macos/yt-ui.app)
+     Signing with identity "-"
+Signing with identity "-"
+Signing /Users/runner/work/yt-dlp-ui/yt-dlp-ui/src-tauri/target/universal-apple-darwin/release/bundle/macos/yt-ui.app/Contents/MacOS/yt-ui
+/Users/runner/work/yt-dlp-ui/yt-dlp-ui/src-tauri/target/universal-apple-darwin/release/bundle/macos/yt-ui.app/Contents/MacOS/yt-ui: replacing existing signature
+Signing with identity "-"
+Signing /Users/runner/work/yt-dlp-ui/yt-dlp-ui/src-tauri/target/universal-apple-darwin/release/bundle/macos/yt-ui.app
+/Users/runner/work/yt-dlp-ui/yt-dlp-ui/src-tauri/target/universal-apple-darwin/release/bundle/macos/yt-ui.app: replacing existing signature
+        Warn skipping app notarization, no APPLE_ID & APPLE_PASSWORD & APPLE_TEAM_ID or APPLE_API_KEY & APPLE_API_ISSUER & APPLE_API_KEY_PATH environment variables found
+    Bundling yt-ui_0.0.2_universal.dmg (/Users/runner/work/yt-dlp-ui/yt-dlp-ui/src-tauri/target/universal-apple-darwin/release/bundle/dmg/yt-ui_0.0.2_universal.dmg)
+     Running bundle_dmg.sh
+    Cleaning /Users/runner/work/yt-dlp-ui/yt-dlp-ui/src-tauri/target/universal-apple-darwin/release/bundle/macos/yt-ui.app
+    Finished 1 bundle at:
+        /Users/runner/work/yt-dlp-ui/yt-dlp-ui/src-tauri/target/universal-apple-darwin/release/bundle/dmg/yt-ui_0.0.2_universal.dmg (242.03 MiB)
+

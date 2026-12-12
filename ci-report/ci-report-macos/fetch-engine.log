@@ -1,0 +1,21 @@
+Fetching engine set for: macos
+- yt-dlp (yt-dlp_macos, nightly)
+  verified yt-dlp_macos (sha256 448b5df0a29ca45b…)
+- ffmpeg + ffprobe
+  verified ffmpeg.zip (sha256 1f66e9a690a7f1c9…)
+  verified ffprobe.zip (sha256 6ef2df5f57504292…)
+  verified ffmpeg.zip (sha256 35b3d82cccc2c1d6…)
+  verified ffprobe.zip (sha256 41ca7b7cba7992e3…)
+- deno (deno-aarch64-apple-darwin.zip)
+  verified deno-aarch64-apple-darwin.zip (sha256 09a92f9c78ae8f62…)
+- deno (deno-x86_64-apple-darwin.zip)
+  verified deno-x86_64-apple-darwin.zip (sha256 a9b39ef1fb1839eb…)
+Engine ready in /Users/runner/work/winch/winch/src-tauri/engine:
+total 1070920
+drwxr-xr-x   7 runner  staff        224 Dec 12 13:21 .
+drwxr-xr-x  17 runner  staff        544 Dec 12 13:21 ..
+-rwxr-xr-x   1 runner  staff  186793072 Dec 12 13:21 deno
+-rwxr-xr-x   1 runner  staff  162203152 Dec 12 13:21 ffmpeg
+-rwxr-xr-x   1 runner  staff  161798832 Dec 12 13:21 ffprobe
+-rw-r--r--   1 runner  staff        359 Dec 12 13:20 README.txt
+-rwxr-xr-x   1 runner  staff   37503488 Dec 12 13:21 yt-dlp
