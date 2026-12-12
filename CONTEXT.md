@@ -1719,6 +1719,11 @@ Branch `ci/release`. Details in `docs/context/14_release_job.context.md`;
   childless v0.0.2). The real mirror and dispatch run only when the owner
   adds the secrets — stub-verified, not proven against Selectel.
 
+- **PR / CI:** [#36](https://github.com/auxfix/winch/pull/36) merged as `2cdf70c`;
+  [run 48973848976](https://github.com/auxfix/winch/actions/runs/48973848976)
+  green on every job (attempt 2: attempt 1 hit two macOS-only flakes, both
+  fixed — `docs/context/17_live_run_fixes.context.md`).
+
 ### fix — missing browser cookie store
 
 Branch `fix/cookie-store`, stacked on `feat/history` @ `98d24e4`.
@@ -1877,4 +1882,33 @@ Same branch (`fix/live-run`), found by the live end-to-end run on
   `docs/verification.md`.
 - **Counts.** vitest 145 → 153, cargo 257 → 270 across the five fix
   commits on this branch.
+
+### PR 12 — release prep (C-8, C-9, D-1…D-3)
+
+- Version `0.1.0` in `package.json`, `src-tauri/tauri.conf.json`,
+  `src-tauri/Cargo.toml`, `src-tauri/Cargo.lock` and `package-lock.json`.
+- `.github/release-notes/v0.1.0.md`: front matter for the manifest (title,
+  highlights, requirements per system, screenshots), the `<!-- pipelines -->`
+  line, what is new since 0.0.1, install notes per system, the unsigned
+  warning, licensing, the "If you installed yt-ui 0.0.1" note. Three
+  screenshots in `.github/release-notes/v0.1.0/`, taken from the built app
+  after real downloads. The notes file joins the brand gate's allowlist for
+  that one required old-name mention.
+- `docs/verification.md` — the record the release checklist requires and
+  nobody had written: every live row (host, link kind, preset, result,
+  engine, date), the defects the run found, and what could not be verified
+  from this network.
+- README: the v0.1.0 feature list, screenshots, the platform table, links
+  to the project site (D-2).
+- `THIRD-PARTY-LICENSES.md`: 563 crates; every declared licence re-read
+  from crates.io on 2026-12-12; the "no LGPL anywhere" sentence corrected —
+  `r-efi` offers LGPL-2.1 as one of three alternatives and the MIT option
+  applies (D-1).
+- `AGENTS.md`, this file, `docs/context/16` and `17` (D-3).
+- PR 10 (`feat/ui-polish`) sacrificed under §9: issue
+  [#38](https://github.com/auxfix/winch/issues/38) lists the design system,
+  the contrast gate, the motion rules and the About box.
+- **Counts:** vitest 34 (v0.0.1) → 123 (before PR 6) → **153**; cargo 77 →
+  243 → **270**.
+- **CI:** pending — link added once green.
 

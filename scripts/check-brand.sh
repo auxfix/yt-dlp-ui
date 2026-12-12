@@ -76,12 +76,13 @@ cmp -s "$root/brand/logo.svg" "$root/src-tauri/app-icon.svg" \
 
 # 9. B-14: no stray old-brand strings ------------------------------------------
 #    allowed: the dated historical mentions in CONTEXT.md, docs/context/*.md,
-#    ASSIGNMENT-v0.1.0.md and the published v0.0.1 release notes — plus
+#    ASSIGNMENT-v0.1.0.md, the published v0.0.1 release notes and the v0.1.0 notes
+#    (their "if you installed the 0.0.1 app" section is required by C-9) — plus
 #    exactly ONE line each in src-tauri/src/migrate.rs (the legacy identifier
 #    constant) and src/strings.ts (the import banner text).
 pattern='yt''-ui|yt''ui|yt''-dlp-ui|youtube'' downloader' # assembled: this file must not match it
 violations=$(git grep -n -i -E "$pattern" -- \
-  ':!CONTEXT.md' ':!docs/context' ':!ASSIGNMENT-v0.1.0.md' ':!.github/release-notes/v0.0.1.md' \
+  ':!CONTEXT.md' ':!docs/context' ':!ASSIGNMENT-v0.1.0.md' ':!.github/release-notes/v0.0.1.md' ':!.github/release-notes/v0.1.0.md' \
   | grep -v -F 'src-tauri/src/migrate.rs:' | grep -v -F 'src/strings.ts:' || true)
 if [ -n "$violations" ]; then
   echo "$violations"

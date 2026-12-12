@@ -5,7 +5,10 @@ A Tauri desktop GUI around yt-dlp: one link in, a file on your disk — YouTube,
 ## Status
 
 - **Stage:** v1 shipped (v0.0.1, Linux). **v0.0.2** added the Windows and
-  macOS pipelines and made all three platforms first-class.
+  macOS pipelines and made all three platforms first-class. **v0.1.0**
+  (2026-12-12) is the first stable release under the new name: platforms,
+  formats, the queue, authorization, proxy, errors and history with file
+  actions; the ui-polish PR was sacrificed (issue #38).
 - **Built via:** grill-me interview — all decisions below are locked.
   Changes since are dated and listed under "Decision log" at the end.
 
@@ -186,3 +189,12 @@ Fresh install on Linux, **Windows** and **macOS** → paste a YouTube URL → pr
 - **2026-12-11** — **unsigned v0.0.2**: SmartScreen and Gatekeeper each show
   a one-time warning; signing and notarization switch on with repository
   secrets and were left as hooks, untested.
+- **2026-12-12** — **v0.1.0, corrections from the live run** (PR #37,
+  `docs/context/17_live_run_fixes.context.md`): a missing browser cookie
+  store classifies as `AuthRequired` and every call site — preview, the
+  job's metadata probe, the download — retries once without the browser
+  flag; a command's response is never applied over events logged while the
+  command was in flight; history records the finished file's size, not the
+  streamed total; thumbnail fetches use the platform's proxy resolution
+  (override, else global). PR 10 (ui-polish) was sacrificed under §9.
+

@@ -39,10 +39,10 @@ the Free Software Foundation; either version 3 of the License, or
 
 Full text: [licenses/gpl-3.0.txt](licenses/gpl-3.0.txt).
 
-> **Correction (v0.0.2):** the v0.0.1 release notes and this file stated
+> **Correction (v0.1.0):** the v0.0.1 release notes and this file stated
 > "GPL-2.0-or-later" and shipped the GPL-2.0 text. That was wrong for the
 > binaries actually bundled, which were GPL-3.0-or-later builds all along.
-> The published v0.0.1 notes are corrected together with the v0.0.2 release,
+> The published v0.0.1 notes are corrected together with the v0.1.0 release,
 > and this file now matches the binaries.
 
 ### ffplay — intentionally not bundled
@@ -116,14 +116,22 @@ obligation to Winch's own code:
 
 ## Rust dependencies
 
-The resolved tree contains 523 crates (`src-tauri/Cargo.lock` — the exact,
-reproducible list). All 522 external crates declare permissive licenses;
-**none is copyleft** (no GPL/LGPL/AGPL anywhere in the dependency tree). The
-mix is dominated by MIT and Apache-2.0 (often dual-licensed), with smaller
-numbers of Unicode-3.0, Zlib, ISC, BSD-3-Clause, Apache-2.0, CDLA-Permissive-2.0
-(webpki-root-certs), and MPL-2.0 (cssparser, selectors, option-ext). The
-MPL-2.0 files are published crate sources, available from their upstream
-repositories listed in `Cargo.lock`. Added in PR 4: `tauri-plugin-opener`
+The resolved tree contains 563 crates (`src-tauri/Cargo.lock` — the exact,
+reproducible list), 562 of them external. **Every one declares a permissive
+licence and none applies copyleft.** This was re-verified on 2026-12-12 for
+the v0.1.0 lockfile: the declared licence of every locked crate version was
+read from the crates.io API (`GET /api/v1/crates/<name>/<version>`), one
+request per crate, with no lookup unanswered. The mix is dominated by MIT and
+Apache-2.0 (often as a choice), with smaller numbers of Unicode-3.0, Zlib,
+ISC, BSD-2-Clause, BSD-3-Clause, BSL-1.0, 0BSD, CDLA-Permissive-2.0
+(webpki-root-certs), MPL-2.0, and `Apache-2.0 WITH LLVM-exception`. Three
+expressions deserve a word: `r-efi` offers `MIT OR Apache-2.0 OR
+LGPL-2.1-or-later` — a choice, and the MIT option applies, so no copyleft
+obligation follows; `aws-lc-sys` is `ISC AND (Apache-2.0 OR ISC) AND OpenSSL`
+(the OpenSSL licence, permissive, with its advertising clause); and the
+MPL-2.0 crates (file-level copyleft for patches to their own files) are
+published crate sources, available from their upstream repositories listed in
+`Cargo.lock`. Added in PR 4: `tauri-plugin-opener`
 (MIT OR Apache-2.0 — the cookies-guide opener, capability-scoped to the
 website host) and the `socks` feature of `reqwest` (same crate, permissive,
 TLS backend unchanged). Added in PR 5 as direct dependencies (both were

@@ -261,3 +261,24 @@ files nor remote hosts, so even the locally cached thumbnail needs a
   if that ever matters, a copied-state chip is the cheap fix.
 - The engine-output expander shows the stored 2,000-char tail; no
   "copy engine log" action yet.
+
+## Evidence added after the merge
+
+- Pull request [#36](https://github.com/auxfix/winch/pull/36), merged as
+  `2cdf70c`; CI [run 48973848976](https://github.com/auxfix/winch/actions/runs/48973848976)
+  green on Frontend, Rust, the three bundles and the Release rehearsal
+  (attempt 2 — see below).
+- Screenshots, both themes, taken from the built AppImage after two real
+  downloads (a Rutube and a YouTube video): `docs/context/shots/16-history-*.png`
+  here, and `.github/release-notes/v0.1.0/history.png` for the release notes.
+- Two macOS flakes on the way, both fixed in the same PR or its successor:
+  a history test read the "file missing" mark synchronously while
+  `check_history_files` was still answering (now awaited, `2cdf70c`), and a
+  2-second real-time bound in the queue test harness
+  ([17](17_live_run_fixes.context.md)).
+- **The live run corrected two things in this iteration** (PR
+  [#37](https://github.com/auxfix/winch/pull/37)): the entry's `fileSize`
+  was the streamed total, not the finished file (a 10 MB mp3 recorded as
+  400 MB), and the thumbnail fetch ignored the proxy setting, so a YouTube
+  thumbnail never cached on a network that needs one.
+

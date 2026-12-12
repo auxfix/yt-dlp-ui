@@ -1,6 +1,6 @@
 [package]
 name = "winch"
-version = "0.0.2"
+version = "0.1.0"
 description = "A desktop downloader for YouTube, Instagram, VK, Rutube and every other site yt-dlp supports — one link in, a file on your disk."
 authors = ["auxfix"]
 edition = "2024"

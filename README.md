@@ -4,15 +4,41 @@ A small desktop GUI around [yt-dlp](https://github.com/yt-dlp/yt-dlp) — pull v
 
 Every release carries the whole engine set inside — yt-dlp (nightly), ffmpeg, ffprobe and deno — so the installer is plug and play: download, install, paste a link.
 
-Features (v1 scope, see `PLAN.md` for the locked decisions):
+## Screenshots
 
-- Paste a URL, pick **mp3** or **video**, hit Download — live %, speed and ETA, plus a live engine log (warnings/retries show up immediately, not after the process ends).
-- Cookies are **optional**: Chrome cookies by default (best bot-check resilience), `None` or a `cookies.txt` file in Settings. If Chrome's store is locked, the download retries once without cookies before failing.
-- **Preflight check on launch**: missing engine/ffmpeg/ffprobe/deno are listed with fix hints, Download stays disabled, and Recheck re-runs the check — no mystery failures.
+| Download | History | Settings |
+| --- | --- | --- |
+| ![The Download tab](.github/release-notes/v0.1.0/download.png) | ![The History tab](.github/release-notes/v0.1.0/history.png) | ![The Settings tab](.github/release-notes/v0.1.0/settings.png) |
+
+## Features
+
+- **Paste a link, see what it is** — a preview with title, channel, duration and thumbnail is checked before anything is added; a playlist comes up as a checklist.
+- **A persistent queue** — add many links and they download one after another; pause, resume, cancel, retry. Unfinished jobs survive a quit or a crash, and Winch asks before it closes with work in the queue.
+- **Platforms** — YouTube, Instagram, VK and Rutube are recognised from the link, each with its own cookie source and error messages; every other site yt-dlp supports works as "any other site".
+- **Six output presets** — Audio · MP3, Audio · M4A, Audio · original, Video · Universal MP4, Video · Best quality (capped at 1080p) and Custom.
+- **Files where you want them** — a filename template (`{title}`, `{channel}`, `{quality}`, …), names that are safe on all three systems and never overwrite each other, a free-space check before each download.
+- **History you can work in** — search, filter and sort past downloads; open the file, show it in its folder, copy the link or the path, download again, send a file to the trash.
+- **Sign-in help** — cookies per platform (from the browser or a `cookies.txt` file), a validation of the cookies file, a warning when a video needs a login. Winch never bypasses a login wall: it is a yt-dlp front-end, and the cookies are yours.
+- **Proxy** — one proxy for everything or a per-platform override; credentials are masked wherever a proxy is displayed.
+- **Errors in plain language** — every failure becomes one sentence, one action and a retry button only where a retry can help; the live engine log stays visible.
+- **Preflight check on launch** — missing engine/ffmpeg/ffprobe/deno are listed with fix hints, Download stays disabled, and Recheck re-runs the check.
 - **Update engine** pulls the newest yt-dlp nightly into app-data; it overrides the bundled yt-dlp while the bundled ffmpeg/ffprobe/deno stay in use.
-- History of past downloads (successes ✅ and failures ✖).
-- Download | History | Settings tabs; settings persist save path, cookie source, cookies file and an optional engine-binary override.
-- **Three installers, one engine set**: a Linux AppImage and `.deb`, a Windows installer and a macOS universal DMG — each built, smoke-checked and published by its own CI pipeline.
+- **Dark and light theme**, keyboard first: `Ctrl/Cmd+V` pastes a link, `Enter` adds it, `Ctrl/Cmd+1/2/3` switch tabs, `Space` pauses or resumes the focused job.
+- **Three installers, one engine set** — a Linux AppImage and `.deb`, a Windows installer and a macOS universal DMG, each built, smoke-checked and published by its own CI pipeline.
+
+## Platforms
+
+| Platform | Recognised from | Sign-in | What was verified |
+| --- | --- | --- | --- |
+| YouTube | `youtube.com`, `youtu.be`, `youtube-nocookie.com` | optional: browser cookies or `cookies.txt` | anonymous video, audio-only, best quality and playlists — yes; login-only videos — covered by tests with recorded engine output, not by a live run |
+| Instagram | `instagram.com` | a login is usually required: browser cookies or `cookies.txt` | the login wall itself — yes; a download with cookies — covered by tests with recorded engine output, not by a live run |
+| VK | `vk.com`, `vk.ru`, `vkvideo.ru` | optional | the real failure shapes (restricted, deleted) — yes; an anonymous download — not verifiable from the build network |
+| Rutube | `rutube.ru` | optional | an anonymous video and the "video missing" failure — yes; playlists and format variants ride the generic path |
+| Any other site | everything yt-dlp supports | per site | whatever yt-dlp can do with the link |
+
+The evidence behind every row is in [`docs/platforms.md`](docs/platforms.md). Guides
+(the cookie guide, for example) and the licence overview live on the
+[project site](https://auxfix.github.io/winch-site/).
 
 ## Install
 

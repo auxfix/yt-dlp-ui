@@ -221,7 +221,8 @@ fix.
   derives its default in `types.ts`, a new delete sentence joins
   `HISTORY_DELETE_ERRORS`, all prose lives in `src/strings.ts`.
 - `src-tauri/src/thumbnail.rs` — the ONE allowlisted remote-image door
-  (V-2): host allowlist → https fetch → `data:` URL for `fetch_thumbnail`.
+  (V-2): host allowlist → https fetch → `data:` URL for `fetch_thumbnail`; the fetch goes through the same
+  proxy resolution as the platform's downloads — override, else global (X-1).
 - `src-tauri/src/async_gate.rs` — the U-7 test: no sync Tauri command does
   I/O or starts a process (rule 16); pure allowlist lives there.
 - `src-tauri/src/health.rs` — preflight incl. `--version` identity probe
@@ -417,3 +418,15 @@ per-user install mode and the installer artwork in `src-tauri/installer/`.
   iteration is 25–30 minutes wall clock; validate on Linux first
   (`llvm-lipo`, `llvm-objdump --macho`, a stubbed `gh` for the release
   script).
+- **The settings file's keys are the Rust field names** (`save_path`,
+  `filename_template`, `proxy_overrides`); only `schemaVersion` is renamed.
+  A hand-written profile with camelCase keys is silently read with defaults —
+  a live run was sent down the wrong path this way.
+- **Drive the built app for real before every release.** Linux AppImage on
+  Xvfb with `GDK_BACKEND=x11` and `WAYLAND_DISPLAY` unset (otherwise the
+  window opens on the real desktop), an isolated `XDG_CONFIG_HOME` /
+  `XDG_DATA_HOME` / `HOME`, XTEST input, then read the file from disk and the
+  app's `history.json`. Iteration 17 found five defects that neither suite
+  could see (`docs/context/17_live_run_fixes.context.md`); the row-by-row
+  record lives in `docs/verification.md`.
+
